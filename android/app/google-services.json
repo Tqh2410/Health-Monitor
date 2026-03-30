@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "215079843767",
+    "project_id": "g9-health-monitor",
+    "storage_bucket": "g9-health-monitor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:215079843767:android:ae70a70ae7387e2cf4da32",
+        "android_client_info": {
+          "package_name": "com.example.health_monitor_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZIu7YiWNVWVXWBB2Nd--oLKBsITjl8Zs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
